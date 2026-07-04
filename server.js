@@ -52,6 +52,10 @@ app.use(
 // Required to read data sent in POST / PUT requests
 app.use(express.json());
 
+//Route Route
+app.get("/",(req,res) => {
+  res.send("API Running Successfully");
+});
 // --------------------------------------------------
 // ROUTE REGISTRATION
 // --------------------------------------------------
